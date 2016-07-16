@@ -1,3 +1,5 @@
-* [[ Home ]]
-* [[ Courses ]]
-* [[ Contribute ]]
+###[[Home]]
+###[[Courses]]
+###[[Style Guide]]
+###[[Template]]
+###[[Contribute]]
