@@ -47,10 +47,10 @@ Note: If CS 401R is chosen, it must be taken for three hours.
 
 **Option 2** One of the eight courses could be from the following:
 
-* CS 498R: Special Topics
+* [[CS 498R: Special Topics]]
 * Any 500-level computer science course.
 
-Note: If either CS 498R or 501R is chosen, it must be taken for three hours.
+Note: If either [[CS 498R|CS 498R: Special Topics]] or 501R is chosen, it must be taken for three hours.
 
 **Option 3** One of the eight courses could be from the following career deepening electives:
 
