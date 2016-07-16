@@ -1,7 +1,6 @@
-# Welcome to the BYU CS Student Wiki
+#BYU CS Student Wiki
 
-## Pages
-
-* [Courses](courses)
-* [Contribute](contribute)  
-...other things to come
+###[[Courses]]
+###[[Style Guide]]
+###[[Template]]
+###[[Contribute]]
