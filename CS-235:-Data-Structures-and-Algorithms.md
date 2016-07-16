@@ -22,4 +22,4 @@ There isn't a ton of homework in this class.  The main thing you have to worry a
 
 ### Projects
 
-There is a project due every two or three weeks.  The projects involve coding the data structures you learn about in C++.  This means you have to manage the memory used yourself and run Valgrind with no memory leaks (even if it's just a few bytes).  You will have to test using Linux, because that's the only OS the passoff programs will work with.  However, you can code remotely and then use ssh to access BYU's Linux servers.
+There is a project due every two or three weeks.  The projects involve coding the data structures you learn about in C++.  This means you have to manage the memory used yourself and run [Valgrind](https://en.wikipedia.org/wiki/Valgrind) with no memory leaks (even if it's just a few bytes).  You will have to test using Linux, because that's the only OS the passoff programs will work with.  However, you can code remotely and then use [SSH](https://en.wikipedia.org/wiki/Secure_Shell) to access BYU's Linux servers.
