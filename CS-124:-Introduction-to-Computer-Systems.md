@@ -6,7 +6,7 @@
 |-----------|-------|
 | Semesters Taught | ? |
 | Typical number of sections | ? |
-| Technologies Used | C++ |
+| Technologies Used | logic gates, assembly, C, Code Composer (ack) |
 
 ## Workload
 
