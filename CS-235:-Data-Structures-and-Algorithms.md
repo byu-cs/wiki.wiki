@@ -1,0 +1,25 @@
+[Back to Courses](courses)
+
+## General Information
+
+| Attribute | Value |
+|-----------|-------|
+| Semesters Taught | ? |
+| Typical number of sections | ? |
+| Technologies Used | C++, Valgrind |
+
+## Workload
+
+This course has a reasonably tough workload.  Get used to it for the rest of CS.
+
+### Learning Outcomes
+
+This course teaches students about several basic data structures, such as linked lists and binary search trees.  You'll be building these data structures from scratch and managing their memory (checked with Valgrind) to ensure that by extension of remembering the grueling experience you'll remember the concepts involved.  You'll also learn why it's important to manage memory properly and to be grateful for every time memory is managed for you.
+
+### Homework
+
+There isn't a ton of homework in this class.  The main thing you have to worry about is the projects.
+
+### Projects
+
+There is a project due every two or three weeks.  The projects involve coding the data structures you learn about in C++.  This means you have to manage the memory used yourself and run Valgrind with no memory leaks (even if it's just a few bytes).  You will have to test using Linux, because that's the only OS the passoff programs will work with.  However, you can code remotely and then use ssh to access BYU's Linux servers.
