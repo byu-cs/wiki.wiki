@@ -22,6 +22,6 @@ There is a substantial amount of homework involving computer science theory prob
 
 ### Projects
 
-There is a project due every two or three weeks.  Their format is similar to [[CS 235|CS 235: Data Structures and Algorithms]] (you'll have to pass off on Linux machines, you can test with [SSH](https://en.wikipedia.org/wiki/Secure_Shell), you'll need to use Valgrind).  Each project builds on the previous one so make sure you don't get stuck early on.
+There is a project due every two or three weeks.  Their format is similar to [[CS 235|CS 235: Data Structures and Algorithms]] (you'll have to pass off on Linux machines, you can test with [SSH](https://en.wikipedia.org/wiki/Secure_Shell), you'll need to use [Valgrind](https://en.wikipedia.org/wiki/Valgrind)).  Each project builds on the previous one so make sure you don't get stuck early on.
 
 You'll be writing a rudimentary compiler for a language called [Datalog](https://en.wikipedia.org/wiki/Datalog), which is syntactically a subset of [Prolog](https://en.wikipedia.org/wiki/Prolog).  The project involves parsing and interpreting text files.  To pass off correctly you need to take a provided file as input and output a file that matches the example exactly.  You can test the differences using a tool like [diff](https://en.wikipedia.org/wiki/Diff_utility).  Learning to manipulate your chosen tool can really help you identify errors in your output files.
