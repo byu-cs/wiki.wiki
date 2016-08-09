@@ -14,7 +14,7 @@ There are no projects, only homework and tests.  The homework may seem easy (usu
 
 ### Learning Outcomes
 
-This class is proof of the computer science part of the computer science major.  You learn only computer theory and weird CS math things that are useful if you're going to grad school or being a computer scientist.  You'll learn hardly anything about coding or languages besides maybe the occasional extremely high level topic (like big O or Turing-completeness).
+This class is proof of the computer science part of the computer science major.  You learn about computational theory, automata theory, and some discrete mathematics.  Some of the key concepts you learn in this class include how Turing Machines work, how regex works, P vs. NP, and what formal grammars look like (how compilers/interpreters process syntax).
 
 ### Homework
 
@@ -25,3 +25,7 @@ Usually you can go to the TAs and review your strategy for approaching the homew
 ### Tests
 
 This is a test based class, not a project based class.  The vast majority of your grade depends on about three tests that you'll take—two midterms and a final.  You'll probably do slightly worse on the tests than you'll do on the homework with no help, so make sure you study.  If you mess up just one of these tests you can completely ruin your chances of getting an A in the class.
+
+### Misc.
+
+The key to this class is essentially memorizing the steps to solve different kinds of problems. For example, the steps to create a Turing machine are abstractly the same, regardless of the problem statement. Same goes for converting Non-deterministic Finite Automata to Deterministic Finite Automata. The unfortunate reality of how the curriculum is taught is that your success depends not on how well you understand the concepts, but how well you know the steps to solving the problems.
