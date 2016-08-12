@@ -26,4 +26,4 @@ There are a couple bigger projects that are handled in groups.  Use of Google Do
 
 ### Tests
 
-The main test is an oral report given as part of the group project.
+The main test is an oral report given as part of the group project, although some sections will have individual projects that may or may not require an oral report. 
