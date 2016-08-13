@@ -1,4 +1,38 @@
-_Copied from Slack_
+[Back to Courses](courses)
+
+## General Information
+
+| Attribute | Value |
+|-----------|-------|
+| Semesters Taught | ? |
+| Typical number of sections | ? |
+| Technologies Used | C#, Visual Studio (required for GUI creation) |
+
+## Workload
+
+Reasonably high.  You'll spend a decent amount of time on the projects and on the tests if you want a good grade.
+
+### Learning Outcomes
+
+This class is meant to increase your knowledge of different algorithms and methods for approaching common CS problems, but you can end up getting bogged down with learning C# and using Visual Studio unless you're familiar with them already.  Students have expressed their desires to code the algorithms used in this class in the language of their choice.
+
+### Homework
+
+Homework is reasonably easy but good preparation for the tests.
+
+### Projects
+
+The projects are time consuming.  They may be easier if you say what you're thinking, code on a whiteboard, and work with a group.
+
+Professor Ventura gives 0% credit for late projects.
+
+### Tests
+
+Tests are more important to focus on in this class.  They are harder to get good grades on than the projects.
+
+### Other comments
+
+_From Joseph Hansen on BYU CS Slack_
 
 Well, I can't make assumptions about which ways you prefer to learn, but I can tell you the advice I would tell myself:
 
