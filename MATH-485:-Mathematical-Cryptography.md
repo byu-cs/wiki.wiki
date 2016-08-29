@@ -37,3 +37,5 @@ Semester Taken: Fall 2015
 I really enjoyed this class, as it seemed to give a lot of the background that CS 465 could not cover. If you want to understand why certain things work or don't work, or the principles behind secure protocols and how to break systems through insecurities, this is much better than just hearing "You shouldn't do that" in CS 465 all the time.
 
 Side bonus, if you take this class, then you are two classes away from a Math minor. All that is required is Math 290, which is another awesome class to take, and Math 314, which can be...a bit rough, but useful.
+
+---
