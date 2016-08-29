@@ -21,6 +21,7 @@ Homework for every class period, usually consisting of 5-10 problems related to 
 ### Projects
 
 2 Group projects:
+
 1. Create a cipher
 2. Break 2 ciphers of other groups
 
