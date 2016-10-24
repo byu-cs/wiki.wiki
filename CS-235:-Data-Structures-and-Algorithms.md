@@ -10,7 +10,7 @@
 
 ## Workload
 
-This course has a reasonably tough workload.  Get used to it for the rest of CS.
+About 10 labs that are spaced out throughout the semester, with 2 exams and occasional homework depending on who you take the course from. Expect ~4-5 hours of work per week.
 
 ### Learning Outcomes
 
