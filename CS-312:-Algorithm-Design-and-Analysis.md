@@ -6,11 +6,11 @@
 |-----------|-------|
 | Semesters Taught | ? |
 | Typical number of sections | ? |
-| Technologies Used | C#, Visual Studio (required for GUI creation) |
+| Technologies Used | C#, Visual Studio (Windows) or Xamarin Studio (Mac OS) (required for GUI creation) |
 
 ## Workload
 
-Reasonably high.  You'll spend a decent amount of time on the projects and on the tests if you want a good grade.
+Reasonably high.  You'll spend a decent amount of time on the projects and studying for the tests if you want a good grade.
 
 ### Learning Outcomes
 
@@ -18,7 +18,7 @@ This class is meant to increase your knowledge of different algorithms and metho
 
 ### Homework
 
-Homework is reasonably easy but good preparation for the tests.
+Homework is reasonably easy but good preparation for the tests.  You may want to talk to the TAs to make sure you're doing it right.
 
 ### Projects
 
@@ -28,7 +28,7 @@ Professor Ventura gives 0% credit for late projects.
 
 ### Tests
 
-Tests are more important to focus on in this class.  They are harder to get good grades on than the projects.
+Tests are more important to focus on in this class.  The tests tend to be harder to do well on than the projects.
 
 ### Other comments
 
