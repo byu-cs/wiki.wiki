@@ -22,7 +22,7 @@ The main homework is reading, unless you count doing the projects.  It's probabl
 
 ### Projects
 
-There is one semester-long project divided into several parts.  You work with the same group on the same project the whole semester. Good leadership in the group is crucial. Every member should know their responsibilities and as long as everyone takes care of their part - which includes thorough testing and ensuring that their part fits in with everyone else's - the project isn't too bad. However the slightest lack of communication of lack of effort from one teammate can be devastating for the group.
+There is one semester-long project divided into several parts.  You work with the same group on the same project the whole semester. Good leadership in the group is crucial. Every member should know their responsibilities and as long as everyone takes care of their part - which includes thorough testing and ensuring that their part fits in with everyone else's - the project is feasible. However the slightest lack of communication of lack of effort from one teammate can be devastating for the group.
 
 ### Tests
 
