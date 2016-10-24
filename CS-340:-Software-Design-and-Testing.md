@@ -10,7 +10,7 @@
 
 ## Workload
 
-Very high.  This is a rare 4 credit class in the CS major, and we all know how 3 credit classes tend to have a 4 credit work load.  You'll be with a group, so you'll need to coordinate working with them a lot.  You will likely pull all-nighters before due dates.
+Very high.  This is a rare 4 credit class in the CS major, and we all know how 3 credit classes tend to have a 4 credit work load.  You'll be with a group, so you'll need to coordinate working with them a lot.
 
 ### Learning Outcomes
 
