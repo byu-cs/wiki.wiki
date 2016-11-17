@@ -12,15 +12,15 @@
 
 The workload might be a bit harder than [[CS 235|CS 235: Data Structures and Algorithms]], but not much.
 
-### Learning Outcomes
+## Learning Outcomes
 
 In this class you'll learn more about data structures as well as general computer science theory.  You'll encounter the low level stuff you start on in this class later in [[CS 252|CS 252: Introduction to Computational and Probabilistic Models in Computer Science]].  You'll strengthen your knowledge of C++.
 
-### Homework
+## Homework
 
 There is a substantial amount of homework involving computer science theory problems (i.e. no code, more like a weird kind of math).  You'll probably want to get help from the TAs with concepts treated in the homework as well as the projects.
 
-### Projects
+## Projects
 
 There is a project due every two or three weeks.  Their format is similar to [[CS 235|CS 235: Data Structures and Algorithms]] (you'll have to pass off on Linux machines, you can test with [SSH](https://en.wikipedia.org/wiki/Secure_Shell), you'll need to use [Valgrind](https://en.wikipedia.org/wiki/Valgrind)).  Each project builds on the previous one so make sure you don't get stuck early on.
 
