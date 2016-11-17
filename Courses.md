@@ -30,7 +30,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 405: Creating and Managing a Software Business]]
 * [[CS 412: Linear Programming & Convex Optimization]]
 * [[CS 418: Bioinformatics]]
-* [[CS 428: Software Engineering]]
+* [[CS 428: Software Engineering]] (probably will not be taught after Fall 2016)
 * [[CS 450: Introduction to Digital Signal and Image Processing]]
 * [[CS 452: Database Modeling Concepts]]
 * [[CS 455: Computer Graphics]]
