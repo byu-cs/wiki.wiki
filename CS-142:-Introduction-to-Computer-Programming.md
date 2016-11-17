@@ -10,26 +10,21 @@
 
 ## Work Load
 
-### Learning Outcomes
+## Learning Outcomes
 
 Students learn the basic programming paradigms through C++. These include varaiables, loops, objects, and solving problems suing these basic constructs.
 
-### Homework
+## Homework
 
 Consists of weekly assignments that are graded automatically online.
 
-### Projects
+## Projects
 
 There is a project due every week (?).
 
 | Project Number | Name | Description |
 | 1 | Hello World / Lab Tutorial | Basic Intro at the lab |
 
-## Reviews
+## Other Comments
 
-Name: John Smith  
-Semester Taken: Fall 2015  
-
-Leave remarks here...
-
-Something for people to do? Won't allow for anonymous reviews, but those could be submitted to repo owners for submission...or they could use a throwaway account.
+?
