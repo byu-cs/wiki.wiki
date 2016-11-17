@@ -5,6 +5,8 @@ Here are some lists of courses.  They are not comprehensive and may not be accur
 ### [CS Major requirements on cs.byu.edu](https://cs.byu.edu/curriculum-bs-computer-science)
 ### [CS Courses on cs.byu.edu](https://cs.byu.edu/courses)
 
+## Course Requirements/Listing
+
 Complete the following:
 
 * [[CS 142: Introduction to Computer Programming]]
