@@ -47,6 +47,18 @@ Note: If CS 401R is chosen, it must be taken for three hours.
 
 **Option 2** One of the eight courses could be from the following:
 
+[Note: Some classes from other categories count here]
+
+* [[CS 401R: Topics in Computer Science]]
+* [[CS 404: Ethics and Computers In Society]]
+* [[CS 405: Creating and Managing a Software Business]]
+* [[CS 412: Linear Programming & Convex Optimization]]
+* [[CS 418: Bioinformatics]]
+* [[CS 450: Introduction to Digital Signal and Image Processing]]
+* [[CS 452: Database Modeling Concepts]]
+* [[CS 455: Computer Graphics]]
+* [[CS 465: Computer Security]]
+* [[CS 470: Introduction to Artificial Intelligence]]
 * [[CS 498R: Special Topics]]
 * Any 500-level computer science course.
 
