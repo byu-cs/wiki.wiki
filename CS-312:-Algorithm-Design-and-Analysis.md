@@ -12,25 +12,25 @@
 
 Reasonably high.  You'll spend a decent amount of time on the projects and studying for the tests if you want a good grade.
 
-### Learning Outcomes
+## Learning Outcomes
 
 This class is meant to increase your knowledge of different algorithms and methods for approaching common CS problems, but you can end up getting bogged down with learning C# and using Visual Studio unless you're familiar with them already.  Students have expressed their desires to code the algorithms used in this class in the language of their choice.
 
-### Homework
+## Homework
 
 Homework is reasonably easy but good preparation for the tests.  You may want to talk to the TAs to make sure you're doing it right.
 
-### Projects
+## Projects
 
 The projects are time consuming.  They may be easier if you say what you're thinking, code on a whiteboard, and work with a group.
 
 Professor Ventura gives 0% credit for late projects.
 
-### Tests
+## Tests
 
 Tests are more important to focus on in this class.  The tests tend to be harder to do well on than the projects.
 
-### Other comments
+## Other comments
 
 _From Joseph Hansen on BYU CS Slack_
 
