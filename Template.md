@@ -12,18 +12,18 @@
 
 ?
 
-### Learning Outcomes
+## Learning Outcomes
 
 ?
 
-### Homework
+## Homework
 
 ?
 
-### Projects
+## Projects
 
 ?
 
-### Tests
+## Tests
 
 ?
