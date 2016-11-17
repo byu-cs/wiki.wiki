@@ -1,5 +1,3 @@
-##Student Course Descriptions
-
 Here are some lists of courses.  They are not comprehensive and may not be accurate.  Please note if certain classes are not available at certain semesters or if they have been changed or discontinued.
 
 ### [CS Major requirements on cs.byu.edu](https://cs.byu.edu/curriculum-bs-computer-science)
