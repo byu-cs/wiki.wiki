@@ -42,27 +42,32 @@ Note: If you change the name of the link, be sure to change the name of the actu
 
 ### Other Prefixes
 
+#### B
+
 * [[BIO 130: Biology]]
 * [[BIO 165: Introduction to Bioinformatics]]
 * [[BIO 365: Computational Biology]]
 
+#### C
 
 * [[CHEM 111: Principles of Chemistry]]
 
+#### E
 
 * [[ENGL 316: Technical Communication]]
-
-
 * [[EC EN 424: Computer Systems]]
 * [[EC EN 425: Real-Time Operating Systems]]
 * [[EC EN 370: (EC En - Math 431) Probability Theory]]
 
+#### G
 
 * [[GEOL 111: Physical Geology]]
 
+#### I
 
 * [[IT 567: Cyber Security and Penetration Testing]]
 
+#### M
 
 * [[MATH 112: Calculus 1]]
 * [[MATH 113: Calculus 2]]
@@ -72,17 +77,17 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[MATH 355: Graph Theory]]
 * [[MATH 425: Mathematical Biology]]
 * [[MATH 485: Mathematical Cryptography]]
-
-
 * [[MMBIO 151: Introduction to Microbiology]]
 * [[MMBIO 261: Infection and Immunity]]
 
+#### P
 
 * [[PHSCS 121: Introduction to Newtonian Mechanics]]
 * [[PHSCS 123: Introduction to Waves, Optics, and Thermodynamics]]
 * [[PHSCS 127: Descriptive Astronomy]]
 * [[PHSCS 220: Introduction to Electricity and Magnetism]]
 
+#### S
 
 * [[STAT 151: Introduction to Bayesian Statistics]]
 * [[STAT 230: Analysis of Variance]]
