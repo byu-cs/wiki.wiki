@@ -54,11 +54,14 @@ Note: If CS 401R is chosen, it must be taken for three hours.
 * [[CS 405: Creating and Managing a Software Business]]
 * [[CS 412: Linear Programming & Convex Optimization]]
 * [[CS 418: Bioinformatics]]
+* [[CS 428: Software Engineering]]
 * [[CS 450: Introduction to Digital Signal and Image Processing]]
 * [[CS 452: Database Modeling Concepts]]
 * [[CS 455: Computer Graphics]]
+* [[CS 456: Intro to User Interface Software]]
 * [[CS 465: Computer Security]]
 * [[CS 470: Introduction to Artificial Intelligence]]
+* [[CS 470: Natural Language Processing]]
 * [[CS 498R: Special Topics]]
 * Any 500-level computer science course.
 
