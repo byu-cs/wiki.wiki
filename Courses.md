@@ -37,7 +37,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 456: Intro to User Interface Software]]
 * [[CS 465: Computer Security]]
 * [[CS 470: Introduction to Artificial Intelligence]]
-* [[CS 470: Natural Language Processing]]
+* [[CS 479: Natural Language Processing]] (unlikely to be taught again)
 * [[CS 498R: Special Topics]]
 
 ### Other Prefixes
