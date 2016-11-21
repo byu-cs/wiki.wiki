@@ -29,3 +29,5 @@ This is a test based class, not a project based class.  The vast majority of you
 ## Misc.
 
 The key to this class is essentially memorizing the steps to solve different kinds of problems. For example, the steps to create a Turing machine are abstractly the same, regardless of the problem statement. Same goes for converting Non-deterministic Finite Automata to Deterministic Finite Automata. The unfortunate reality of how the curriculum is taught is that your success depends not on how well you understand the concepts, but how well you know the steps to solving the problems.
+
+The class has 3 tests worth 25% of your grade each, and the remaining 25% is the homework. There is nothing else they grade. After the first test the class becomes mostly written descriptions about Turing machines
