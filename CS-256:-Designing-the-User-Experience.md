@@ -10,15 +10,15 @@
 
 ## Workload
 
-Easy.  This class is a joke compared to other CS classes, especially if you have any background in web programming.
+Easy.  This class is a easy compared to other CS classes, especially if you have any background in web programming.
 
 ## Learning Outcomes
 
-This class is meant to help you design software experiences that are easy and pleasing to use.  That being said, you will also need to implement basic GUIs from scratch using simple web programming.
+This class is meant to help you design software experiences that are easy and pleasing to use. That being said, you will also need to implement basic GUIs from scratch using simple web programming.
 
 ## Homework
 
-Homework is mixed.  Usually it's part of a project you're working on or some light reading.
+Homework is mixed.  Usually it's part of a project you're working on or some light reading. 
 
 ## Projects
 
