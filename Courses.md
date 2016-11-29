@@ -35,6 +35,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 452: Database Modeling Concepts]]
 * [[CS 455: Computer Graphics]]
 * [[CS 456: Intro to User Interface Software]]
+* [[CS 460: Computer Communications and Networking]]
 * [[CS 465: Computer Security]]
 * [[CS 470: Introduction to Artificial Intelligence]]
 * [[CS 479: Natural Language Processing]] (unlikely to be taught again)
