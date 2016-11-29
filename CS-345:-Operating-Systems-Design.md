@@ -5,7 +5,7 @@
 | Attribute | Value |
 |-----------|-------|
 | Semesters Taught | ? |
-| Typical number of sections | ? |
+| Typical number of sections | 1 |
 | Technologies Used | C, Terminal/Command Line |
 
 ## Workload
