@@ -18,7 +18,7 @@ This class is meant to teach you common design patterns for writing large softwa
 
 ## Homework
 
-The main homework is reading, unless you count doing the projects.  It's probably a good idea to read, but you might do okay without it.
+The main homework is reading, unless you count doing the projects.  It's probably a good idea to read, but you probably won't miss much without it in terms of your grade.
 
 ## Projects
 
