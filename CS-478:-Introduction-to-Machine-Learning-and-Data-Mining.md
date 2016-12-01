@@ -22,3 +22,6 @@ There are a total of five projects. Each project consists of three parts:
 1. **Coding up a model**: Typically the longest time commitment, and you'll go back to this part even after you think you're done
 2. **Proof of concept**: You're given some datasets to work with, you are to predict the behavior of your model, and then show actual results
 3. **Experiment**: Your model is tweaked in some way to test the limits of its accuracy and precision. 
+
+## Exams
+It's easy to do well on the coding projects, but poorly on the exams. These test your comprehension of mathematical principles surrounding the models, and most things you take for granted in code will be asked to demonstrate explicitly on paper. 
