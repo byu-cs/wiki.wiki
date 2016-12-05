@@ -11,6 +11,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 
 ### CS Prefix
 
+* [[CS 100: Fundamentals of Computing]]
 * [[CS 142: Introduction to Computer Programming]]
 * [[CS 124: Introduction to Computer Systems]]
 * [[CS 235: Data Structures and Algorithms]]
@@ -39,8 +40,10 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 465: Computer Security]]
 * [[CS 470: Introduction to Artificial Intelligence]]
 * [[CS 478: Introduction to Machine Learning and Data Mining]]
-* [[CS 498R: Special Topics]]
 * [[CS 479: Natural Language Processing]] (unlikely to be taught again)
+* [[CS 478: Introduction to Machine Learning and Data Mining]]
+* [[CS 486: Verification and Validation]]
+* [[CS 498R: Special Topics]]
 
 ### Other Prefixes
 
