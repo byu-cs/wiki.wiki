@@ -4,7 +4,7 @@
 
 | Attribute | Value |
 |-----------|-------|
-| Semesters Taught | Winter, Spring |
+| Semesters Taught | W, Sp |
 | Typical number of sections | 1 |
 | Technologies Used | C, Terminal/Command Line |
 
