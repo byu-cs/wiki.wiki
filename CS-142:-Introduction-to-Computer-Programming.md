@@ -5,16 +5,16 @@
 | Attribute | Value |
 |-----------|-------|
 | Semesters Taught | F, W, Sp, Su |
-| Typical number of sections | Semester: 7-8, Term: 1 |
+| Typical number of sections | Semester: 7-8, Term: 1-2 |
 | Technologies Used | C++, Visual Studio|
 
 ## Work Load
 
-About ten labs spaced throughout the semester, ten online homework assignments (four problems for most homeworks), and in class quizzes. 
+About ten labs spaced throughout the semester, ten online homework assignments (four problems for most homeworks), and in class quizzes. Students tend to spend about __ hours outside of class studying and coding. 
 
 ## Learning Outcomes
 
-Students learn the basic programming paradigms through C++. These include variables, loops, objects, and solving problems suing these basic constructs.
+Students learn the basic programming paradigms through C++. These include variables, loops, objects, and solving problems using these basic constructs.
 
 ## Homework
 
