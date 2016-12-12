@@ -58,6 +58,8 @@ There is a project or exam (two midterms, one final) approximately every week.
 
 3. Online ZYBooks class (using an online, interactive textbook where you get instant feedback on most homework and most labs; NO lectures) *recommended only for those with prior programming experience 
 
-###Students in the traditional section are expected to code in Visual Studio (VS). Labs should be submitted as zipped VS projects. It is highly recommended to have a Windows computer, or use a virtual windows machine. If you don't have access to either of those, there are two entire computer labs dedicated to students and TAs for this class. Students are able to use VS on the lab machines until the building closes at night. 
+###Students in the traditional sections:
+Are expected to code in Visual Studio (VS). Labs should be submitted as zipped VS projects. It is highly recommended to have a Windows computer, or use a virtual windows machine. If you don't have access to either of those, there are two entire computer labs dedicated to students and TAs for this class. Students are able to use VS on the lab machines until the building closes at night. 
 
-###Students in the ZYBook sections are expected to submit essentially all of their code to the ZYBooks website. This means you are free to code in any IDE or text-editor you would like (emacs, sublime, atom, xcode, etc), but the TAs are definitely used to students coding in VS. Please note that future CS classes expect students to be able to use Linux and run their code from the terminal. 
+###Students in the ZYBook sections:
+Are expected to submit essentially all of their code to the ZYBooks website. This means you are free to code in any IDE or text-editor you would like (emacs, sublime, atom, xcode, etc), but the TAs are definitely used to students coding in VS. Please note that future CS classes expect students to be able to use Linux and run their code from the terminal. 
