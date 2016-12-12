@@ -24,7 +24,7 @@ Consists of weekly assignments that are graded automatically online through eith
 
 There is a project or exam (two midterms, one final) approximately every week.
 
-#| Project Number | Name | Description |
+###| Project Number | Name | Description |
 
 | 0 | Hello World / Lab Tutorial | Basic Intro at the lab |
 
