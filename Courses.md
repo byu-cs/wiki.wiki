@@ -13,7 +13,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 
 * [[CS 100: Fundamentals of Computing]]
 * [[CS 142: Introduction to Computer Programming]]
-* [[CS 124: Introduction to Computer Systems]]
+* [[CS 224: Introduction to Computer Systems]]
 * [[CS 235: Data Structures and Algorithms]]
 * [[CS 236: Discrete Structures]]
 * [[CS 240: Advanced Programming Concepts]]
