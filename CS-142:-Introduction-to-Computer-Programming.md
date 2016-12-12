@@ -25,7 +25,28 @@ Consists of weekly assignments that are graded automatically online through eith
 There is a project or exam (two midterms, one final) approximately every week.
 
 | Project Number | Name | Description |
-| 1 | Hello World / Lab Tutorial | Basic Intro at the lab |
+
+| 0 | Hello World / Lab Tutorial | Basic Intro at the lab |
+
+| 1 | Do As I am Doing | 
+
+| 2 | Pizza | Basic Intro at the lab |
+
+| 3 | Hybrid Car |
+
+| 4 | Plinko | 
+
+| 5 | Plinko with Functions | 
+
+| 6 | Hot Plate |
+
+| 7 | Restaurants | 
+
+| 8 | Car Dealership | 
+
+| 9 | Rock, Paper, Scissors | 
+
+| 10 | Real Estate | 
 
 ## Other Comments
 
