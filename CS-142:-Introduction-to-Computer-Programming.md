@@ -29,4 +29,7 @@ There is a project or exam (two midterms, one final) approximately every week.
 
 ## Other Comments
 
-?
+Please note that starting Fall 2016 the department began offering three flavors of this class. 
+1. Traditional Class (using the traditional paper textbook and having traditional lectures)
+2. ZYBooks Class (using an online, interactive textbook where you get instant feedback on most homework and most labs; traditional lectures)
+3. Online ZYBooks class (using an online, interactive textbook where you get instant feedback on most homework and most labs; NO lectures)
