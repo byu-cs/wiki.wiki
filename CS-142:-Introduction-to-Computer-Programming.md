@@ -24,17 +24,17 @@ Consists of weekly assignments that are graded automatically online through eith
 
 There is a project or exam (two midterms, one final) approximately every week.
 
-| Project Number | Name | Description |
+#| Project Number | Name | Description |
 
 | 0 | Hello World / Lab Tutorial | Basic Intro at the lab |
 
 | 1 | Do As I am Doing | using escape sequences |
 
-| 2 | Pizza | Basic Intro at the lab | |
+| 2 | Pizza | using conditional statements, comparison operators |
 
-| 3 | Hybrid Car |
+| 3 | Hybrid Car | using conditional statements and booleans |
 
-| 4 | Plinko | 
+| 4 | Plinko | using for, do, do-while loops |
 
 | 5 | Plinko with Functions | using functions |
 
@@ -42,11 +42,11 @@ There is a project or exam (two midterms, one final) approximately every week.
 
 | 7 | Restaurants | using vectors |
 
-| 8 | Car Dealership | 
+| 8 | Car Dealership | using classes when the .h and .cpp files are provided |
 
-| 9 | Rock, Paper, Scissors OR Playlist| 
+| 9 | Rock, Paper, Scissors OR Playlist| using classes, creating .h .cpp files |
 
-| 10 | Real Estate | using classes and polymorphism |
+| 10 | Real Estate | using classes, inheritance, polymorphism |
 
 ## Other Comments
 
