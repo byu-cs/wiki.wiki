@@ -5,7 +5,7 @@
 | Attribute | Value |
 |-----------|-------|
 | Semesters Taught | F, W, Sp, Su |
-| Typical number of sections | Semester: 4-6, Term: 1-2 |
+| Typical number of sections | Semester: 4-6, Term: 0-2 |
 | Technologies Used | C++, Valgrind |
 
 ## Workload
