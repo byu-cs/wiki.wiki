@@ -26,9 +26,9 @@ There is a project or exam (two midterms, one final) approximately every week.
 
 ###| Project Number | Name | Description |
 
-| 0 | Hello World / Lab Tutorial | Basic Intro at the lab |
+| 0 | Hello World | using lab computers, opening Visual Studio, what libraries are |
 
-| 1 | Do As I am Doing | using escape sequences |
+| 1 | Do As I am Doing | using escape sequences, printing to the terminal |
 
 | 2 | Pizza | using conditional statements, comparison operators |
 
@@ -44,7 +44,7 @@ There is a project or exam (two midterms, one final) approximately every week.
 
 | 8 | Car Dealership | using classes when the .h and .cpp files are provided |
 
-| 9 | Rock, Paper, Scissors OR Playlist| using classes, creating .h .cpp files |
+| 9 | Rock, Paper, Scissors OR Playlist | using classes, creating .h .cpp files |
 
 | 10 | Real Estate | using classes, inheritance, polymorphism |
 
