@@ -41,7 +41,6 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 470: Introduction to Artificial Intelligence]]
 * [[CS 478: Introduction to Machine Learning and Data Mining]]
 * [[CS 479: Natural Language Processing]] (unlikely to be taught again)
-* [[CS 478: Introduction to Machine Learning and Data Mining]]
 * [[CS 486: Verification and Validation]]
 * [[CS 498R: Special Topics]]
 
