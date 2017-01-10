@@ -22,8 +22,12 @@ Homework is reasonably easy compared to the projects.  Just read the book and co
 
 ## Projects
 
-By far the hardest part of the class.  You'll spend all your time on the projects.  Make sure you work on them consistently and talk to the TA for help.  This is a small class and there's only one TA, so you might want to even adjust your schedule to get help (you'll need it).
+By far the hardest part of the class.  You'll spend all your time on the projects.  Make sure you work on them consistently and talk to the TA for help.  This is a small class and there's only one or two TAs, so you might want to even adjust your schedule to get help (you WILL need it).
 
 ## Tests
 
-You'll be given a preview of the test with no answers so if you're diligent you can find all the answers and take a copy with you to the testing center.  Unless you know everything you probably want to do this because even with that paper full of answers some students score only 75%–85%.
+You'll be given a preview of the test with no answers so if you're diligent you can find all the answers and take a copy with you to the testing center.  Unless you know everything you probably want to do this because even with that paper full of answers some students (I would say most) score only 75%–85%.
+
+## Other Insights
+
+Professor Roper teaches this class, and if you have taken CS 224 from him you know his teaching style. In my experience, the way the class was taught made it significantly harder to understand the concepts. Throughout the semester I felt more like I was trying to fiddle with the given codebase to make it work rather than actually writing understandable code. I do not recommend this class as it is, unless you are very interested in the concepts mentioned in "Learning Outcomes" above.
