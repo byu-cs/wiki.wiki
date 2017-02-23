@@ -3,7 +3,7 @@ Here are some lists of courses.  They are not comprehensive and may not be compl
 ### [CS Major requirements on cs.byu.edu](https://cs.byu.edu/curriculum-bs-computer-science)
 ### [CS Courses on cs.byu.edu](https://cs.byu.edu/courses)
 
-Note: if you click on a course on the cs.byu.edu and then click "All Semesters" you can see a list of websites used by different teachers of that course.
+Note: if you click on a course on the [cs.byu.edu/courses](https://cs.byu.edu/courses) page and then click "All Semesters" you can see a list of websites used by different teachers of that course.
 
 ## Courses Associated with the CS Major
 
