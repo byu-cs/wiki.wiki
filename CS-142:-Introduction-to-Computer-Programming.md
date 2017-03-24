@@ -10,7 +10,7 @@
 
 ## Work Load
 
-About ten labs spaced throughout the semester, ten online homework assignments (four problems for most homeworks), and in class quizzes. Students tend to spend about __ hours outside of class studying and coding. 
+About ten labs spaced throughout the semester, ten online homework assignments (four problems for most homeworks), and in class quizzes. Students tend to spend about 3-5 hours per week outside of class studying and coding. 
 
 ## Learning Outcomes
 
