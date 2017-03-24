@@ -5,12 +5,14 @@
 | Attribute | Value |
 |-----------|-------|
 | Semesters Taught | ? |
-| Typical number of sections | ? |
-| Technologies Used | logic gates, assembly, C, Code Composer (ack) |
+| Typical number of sections | 2 |
+| Technologies Used | logic gates, assembly/machine code, C, Code Composer |
 
 ## Workload
 
-This course has a hard workload compared to 142, but sets the standard for the majority of CS courses.  The projects aren't too hard if you start early and rely on the TAs for help when you don't understand something.  Many projects will involve concepts you can't Google or easily learn on your own.  Most of the course you will be programming a proprietary circuit board that Paul Roper designed.  You can imagine that documentation is spotty.  Make sure you start on the labs early so you have plenty of time with the TAs before they get swamped on due dates.
+This course has a hard workload compared to 142, but sets the standard for the majority of CS courses.  The projects aren't too hard if you start early and rely on the TAs for help when you don't understand something.  Most projects will involve concepts you can't Google or easily learn on your own.  Most of the course you will be programming a proprietary circuit board that Paul Roper designed.  You can imagine that documentation is spotty.  Make sure you start on the labs early so you have plenty of time with the TAs before they get swamped on due dates.
+
+Brother Roper says most people in this class get a very high grade or a very low grade. All of the labs have a copious amount of extra credit that you can earn by completing extra tasks.
 
 ## Learning Outcomes
 
