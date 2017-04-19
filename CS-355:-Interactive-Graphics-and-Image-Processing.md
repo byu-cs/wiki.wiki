@@ -6,7 +6,7 @@
 |-----------|-------|
 | Semesters Taught | ? |
 | Typical number of sections | ? |
-| Technologies Used | ? |
+| Technologies Used | Java, Java Swing |
 
 ## Workload
 
@@ -22,7 +22,7 @@
 
 ## Projects
 
-?
+Simple graphics editor clone—create, move, resize, order, color shapes.  Some 3D work as well.
 
 ## Tests
 
