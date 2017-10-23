@@ -6,7 +6,7 @@
 |-----------|-------|
 | Semesters Taught | Varies |
 | Typical number of sections | 1 |
-| Technologies Used | Java, Python, Weka |
+| Technologies Used | C++, Java, and Python toolkits provided, but can use any language. Weka |
 
 ## Work Load
 The coursework revolves around five core models of machine learning/data mining: (1) Perceptron, (2) Backpropagation, (3) Decision Tree, (4) K-Nearest Neighbors, and (5) Clustering. Each model typically has several dedicated lectures, a few homework problems, and a major coding project. Estimate about 20 hours per project plus whatever remaining time necessary to grasp the concepts before implementation.
