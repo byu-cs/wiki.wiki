@@ -22,11 +22,11 @@ Occasional homework assignment based on the concepts you'll need to code in the 
 
 ## Projects
 
-First few projects will help you get your feet wet with Python. Then there are some variants of 2D image manipulations. (Linear Transformations: Scaling/Rotating/Translating, Image Blurring/Edge detection with kernels, as contrast/brightness changes) 1-6hours/week depending on your grasp of the concepts. When the material and the math click some go very fast.
+First few projects will help you get your feet wet with Python. Then there are some variants of 2D image manipulations. (Linear Transformations: Scaling/Rotating/Translating, Image Blurring/Edge detection with kernels, as contrast/brightness changes) 1-6hours/week depending on your grasp of the concepts. When the material and the math click some go very fast. Labs rarely top 100 lines but there is almost no boilerplate code, just straight application of mathematical concepts.
 
 ## Tests
 
-The midterms are a mix of multiple choice and some problems to work out on paper. Emphasis on the concepts rather than implementation in any particular language.
+The midterms are a mix of multiple choice and some problems to work out on paper. Emphasis on the concepts rather than implementation in any particular language. Professor Morse allows an 8.5x11 double-sided sheet of notes for all tests.
 
 ## Other Comments
 
