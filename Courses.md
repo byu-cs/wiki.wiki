@@ -37,6 +37,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 428: Software Engineering]]
 * [[CS 450: Introduction to Digital Signal and Image Processing]]
 * [[CS 452: Database Modeling Concepts]]
+* [[CS 453: Fundamentals of Information Retrieval]]
 * [[CS 455: Computer Graphics]]
 * [[CS 456: Intro to User Interface Software]]
 * [[CS 460: Computer Communications and Networking]]
