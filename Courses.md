@@ -20,7 +20,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 235: Data Structures and Algorithms]]
 * [[CS 236: Discrete Structures]]
 * [[CS 240: Advanced Programming Concepts]]
-* [[CS 252: Introduction to Computational and Probabilistic Models in Computer Science]]
+* [[CS 252: Introduction to Computational Theory]]
 * [[CS 256: Designing the User Experience]]
 * [[CS 260: Web Programming]]
 * [[CS 312: Algorithm Design and Analysis]]
