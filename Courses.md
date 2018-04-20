@@ -24,6 +24,7 @@ Note: If you change the name of the link, be sure to change the name of the actu
 * [[CS 256: Designing the User Experience]]
 * [[CS 260: Web Programming]]
 * [[CS 312: Algorithm Design and Analysis]]
+* [[CS 324: Systems Programming]]
 * [[CS 330: Concepts of Programming Languages]]
 * [[CS 340: Software Design and Testing]]
 * [[CS 345: Operating Systems Design]]
