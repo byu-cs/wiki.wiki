@@ -10,7 +10,7 @@
 
 ## Workload
 
-About 10 labs that are spaced out throughout the semester, with 2 exams and occasional homework depending on who you take the course from. Expect ~4-5 hours of work per week.
+About 10 labs that are spaced out throughout the semester, with 2 exams and occasional homework depending on who you take the course from. Expect ~4-9 hours of work per week depending on experience level.
 
 ## Learning Outcomes
 
