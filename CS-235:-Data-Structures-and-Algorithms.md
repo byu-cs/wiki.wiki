@@ -18,8 +18,8 @@ This course teaches students about several basic data structures, such as linked
 
 ## Homework
 
-There isn't a ton of homework in this class.  The main thing you have to worry about is the projects.
+There isn't a ton of homework in this class.  The main thing you have to worry about is the labs.
 
-## Projects
+## Lab
 
-There is a project due every two or three weeks.  The projects involve coding the data structures you learn about in C++.  This means you have to manage the memory used yourself and run [Valgrind](https://en.wikipedia.org/wiki/Valgrind) with no memory leaks (even if it's just a few bytes).  You will have to test using Linux, because that's the only OS the passoff programs will work with.  However, you can code remotely and then use [SSH](https://en.wikipedia.org/wiki/Secure_Shell) to access BYU's Linux servers.
+There is a lab due every one or two weeks.  The projects involve coding the data structures you learn about in C++.  This means you have to manage the memory used yourself and run [Valgrind](https://en.wikipedia.org/wiki/Valgrind) with no memory leaks (even if it's just a few bytes).  Passing off is done online with the compiler results emailed to the student's email. The labs are peer graded based on a given rubric.
