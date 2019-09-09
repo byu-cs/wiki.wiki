@@ -7,6 +7,7 @@
 | Semesters Taught | F, W |
 | Typical number of sections | 1 |
 | Technologies Used | student decides (C, C++, Java, or Python recommended) |
+| Current Site | https://cs465.internet.byu.edu/fall-2019/ |
 
 ## Workload
 
